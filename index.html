@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Video Açılıyor...</title>
+
+<style>
+body{
+background:black;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+height:100vh;
+font-family:Arial;
+text-align:center;
+}
+
+button{
+padding:20px 40px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:red;
+color:white;
+cursor:pointer;
+}
+
+#sayac{
+margin-top:20px;
+font-size:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Videoyu izlemek için tıkla</h1>
+
+<button onclick="baslat()">Videoyu Aç</button>
+
+<div id="sayac"></div>
+
+<script>
+
+function baslat(){
+
+window.open("https://youtube.com/shorts/rh1OWmKsUq4","_blank");
+
+let time = 15;
+
+document.getElementById("sayac").innerText = time;
+
+let geri = setInterval(function(){
+
+time--;
+
+document.getElementById("sayac").innerText = time;
+
+if(time <= 0){
+
+clearInterval(geri);
+
+window.location.href="https://sites.google.com/view/oyaaaa/home";
+
+}
+
+},1000);
+
+}
+
+</script>
+
+</body>
+</html>
